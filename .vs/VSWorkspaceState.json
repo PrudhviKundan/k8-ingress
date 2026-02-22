@@ -1,8 +1,9 @@
 {
   "ExpandedNodes": [
     "",
-    "\\app1"
+    "\\Local settings (.vs)",
+    "\\Local settings (.vs)\\ingress"
   ],
-  "SelectedNode": "\\app1\\Dockerfile",
+  "SelectedNode": "\\Local settings (.vs)",
   "PreviewInSolutionExplorer": false
 }
